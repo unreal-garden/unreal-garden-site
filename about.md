@@ -11,7 +11,7 @@ toc_sticky: true
 
 **Unreal{% include inline-logo.html %}Garden** is an **Unreal Engine** learning community with a focus on UI.
 
-It grew out of [**ben{% include inline-logo.html %}ui**](https://benui.ca/).
+It grew out of [**benui**](https://benui.ca/).
 
 It has some core principles:
 
@@ -45,7 +45,7 @@ There's a [Discord](https://discord.com/invite/QQM3tTw7zQ), come hang out, learn
 
 ## History
 
-Unreal Garden was started in 2025. It was based on [**ben{%- include inline-logo.html -%}ui**](https://benui.ca/)'s set of tutorials and documentation for Unreal Engine and UI. He decided to step back from being the sole maintainer of his site and make it into something that many people could continue to maintain and contribute to.
+Unreal Garden was started in 2025. It was based on [**benui**](https://benui.ca/)'s set of tutorials and documentation for Unreal Engine and UI. He decided to step back from being the sole maintainer of his site and make it into something that many people could continue to maintain and contribute to.
 
 
 ## License
